@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ABHAY.DEV</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="nav-box">
+        <div class="logo">
+          <span class="braces">{ }</span>
+          <span>ABHAY.DEV</span>
+        </div>
+        <div class="navbar_container">
+          <input type="checkbox" id="menu-toggle" />
+          <label for="menu-toggle" class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="project.html">Projects</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <div class="home-section" id="home">
+      <div class="center-section">
+        <div class="left-section">
+          <h1>Welcome To <br />ABHAY.DEV</h1>
+          <p>
+            Full-Stack developer specializingin modernweb technologies. i create
+            scalable applications with clean code and exceptional user
+            experience using react, node.js, and cloud platforms.
+          </p>
+          <div class="btn-container">
+            <button class="project">View Projects</button>
+            <button class="touch">Resume</button>
+          </div>
+        </div>
+        <div class="right-section">
+          <img src="./assets/avatar.png" height="400" width="400" alt="" />
+        </div>
+      </div>
+    </div>
+
+    <section class="about-section" id="about">
+      <div class="about-container">
+        <div class="about-left">
+          <img src="./assets/myimage.jpg" alt="About Avatar" />
+        </div>
+        <div class="about-right">
+          <h1>About Me</h1>
+          <p>
+            I'm <span>Abhay Panchal</span>, a passionate Full-Stack Developer
+            who loves building modern, scalable, and interactive web
+            applications. My mission is to turn ideas into clean, efficient, and
+            visually appealing digital solutions.
+          </p>
+          <p>
+            I specialize in working with the
+            <b style="color: #9b5cff">MERN stack</b> — MongoDB, Express, React,
+            and Node.js — and I'm constantly exploring new technologies to stay
+            ahead in the fast-changing world of web development.
+          </p>
+          <div class="skills-icon">
+            <img
+              src="./assets/html.png"
+              alt="HTML Logo"
+              height="40"
+              width="40"
+            />
+            <img src="./assets/css.png" alt="CSS Logo" height="40" width="40" />
+            <img
+              src="./assets/js.png"
+              alt="JAVASCRIPT Logo"
+              height="40"
+              width="40"
+            />
+            <img
+              src="./assets/react.png"
+              alt="React.js Logo"
+              height="40"
+              width="40"
+            />
+          </div>
+          <button class="explore-btn" onclick="window.open('about.html')">
+            Explore My Journey →
+          </button>
+        </div>
+      </div>
+    </section>
+    <section class="projects-section" id="projects">
+      <div class="projects-header">
+        <h1 class="section-title">My Projects</h1>
+        <button class="view-all-btn" onclick="window.open('project.html')">
+          View All →
+        </button>
+      </div>
+
+      <div class="projects-container">
+        <div class="project-card">
+          <img src="./assets/ecomm.png" alt="E-Commerce Website" />
+          <div class="project-info">
+            <h3>E-Commerce Website</h3>
+            <p>
+              A full-featured online store built with the MERN stack, offering
+              product filtering, user login, and secure payments.
+            </p>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <img src="./assets/logo.png" alt="Portfolio Website" />
+          <div class="project-info">
+            <h3>Portfolio Website</h3>
+            <p>
+              A responsive futuristic portfolio with glowing effects and clean
+              animations that highlight skills and experience.
+            </p>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <img src="./assets/share.jpg" alt="QuickText Share" />
+          <div class="project-info">
+            <h3>QuickText Share</h3>
+            <p>
+              A text sharing web app that lets users send and receive text
+              instantly using unique codes — built with MERN and real-time sync.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="services-section" id="services">
+      <div class="services-container">
+        <h1 class="section-title">My Services</h1>
+        <div class="services-box">
+          <div class="service-card">
+            <i class="fa-solid fa-code"></i>
+            <h3>Web Development</h3>
+            <p>
+              I build responsive and interactive web applications using modern
+              technologies like React, Node.js, and MongoDB.
+            </p>
+          </div>
+          <div class="service-card">
+            <i class="fa-solid fa-paint-brush"></i>
+            <h3>UI/UX Design</h3>
+            <p>
+              I design clean and intuitive user interfaces with a focus on user
+              experience and modern design trends.
+            </p>
+          </div>
+          <div class="service-card">
+            <i class="fa-solid fa-chart-line"></i>
+            <h3>SEO Optimization</h3>
+            <p>
+              I improve website visibility on search engines through optimized
+              structure, speed, and keyword strategies to boost ranking.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonials-section" id="testimonials">
+      <div class="testimonials-container">
+        <h1 class="section-title">Testimonials</h1>
+        <div class="testimonial-box">
+          <div class="testimonial-card">
+            <p>
+              “Abhay is a talented developer who delivers beautiful, functional
+              designs. Working with him was effortless and enjoyable!”
+            </p>
+
+            <h3>- Drashti Panchal</h3>
+            <span>Frontend Developer</span>
+          </div>
+          <div class="testimonial-card">
+            <p>
+              “His projects show a deep understanding of full-stack development.
+              Truly professional and creative.”
+            </p>
+            <h3>- Karan Shah</h3>
+            <span>Software Engineer</span>
+          </div>
+          <div class="testimonial-card">
+            <p>
+              “Abhay's portfolio blew me away! The attention to detail and
+              glowing effects show real passion for his craft.”
+            </p>
+            <h3>- Riya Patel</h3>
+            <span>Makeup Artist</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="contact-container">
+        <h1 class="contact-title">Get In Touch</h1>
+        <p class="contact-subtitle">
+          Feel free to reach out for collaborations or just a friendly hello!
+        </p>
+        <form class="contact-form">
+          <input type="text" placeholder="Your Name" required />
+          <input type="email" placeholder="Your Email" required />
+          <textarea placeholder="Your Message" rows="6" required></textarea>
+          <button type="submit" class="contact-btn">Send Message</button>
+        </form>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-top">
+          <div class="footer-logo">
+            <span class="braces">{ }</span>
+            <span>ABHAY.DEV</span>
+          </div>
+
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+
+          <div class="footer-socials">
+            <a href="https://github.com/abhaypanchalprogrammer" target="_blank"
+              ><i class="fa-brands fa-github"></i
+            ></a>
+            <a href="https://www.linkedin.com" target="_blank"
+              ><i class="fa-brands fa-linkedin"></i
+            ></a>
+            <a href="https://twitter.com" target="_blank"
+              ><i class="fa-brands fa-twitter"></i
+            ></a>
+            <a href="mailto:abhaypanchalprogrammer@gmail.com"
+              ><i class="fa-solid fa-envelope"></i
+            ></a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2025 <span>ABHAY.DEV</span> — All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
